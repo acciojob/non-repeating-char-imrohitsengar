@@ -10,7 +10,6 @@ function firstNonRepeatedChar(str) {
             map.set(char, 1);
         }
     }
-
     // Find first character with count 1
     for (let char of str) {
         if (map.get(char) === 1) {
@@ -20,5 +19,5 @@ function firstNonRepeatedChar(str) {
 
     return null;
 }
-// const input = prompt("Enter a string");
-// alert(firstNonRepeatedChar(input)); 
+const input = prompt("Enter a string");
+alert(firstNonRepeatedChar(input)); 
